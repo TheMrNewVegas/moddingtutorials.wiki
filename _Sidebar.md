@@ -1,7 +1,7 @@
 # [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
 
 ## **Fallout 2 Guides**
-- [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
+### - [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
 - [Exit Grids](https://github.com/TheMrNewVegas/moddingtutorials/wiki/2.-FO2%E2%80%90ExitGrids)
 - [Modding on Windows 10](https://github.com/TheMrNewVegas/moddingtutorials/wiki/3.-FO2%E2%80%90W10)
 - [FO2 Script Extender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/4.-FO2%E2%80%90Sfall%E2%80%90Intro)
