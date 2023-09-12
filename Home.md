@@ -24,4 +24,6 @@ Again, this resource is not meant to be a definitive collection or a replacement
 
 - I have included the Wabbajack modlist compilation guide in the sidebar. Thank you to Halgari and the Wabbajack team for creating a program which can easily solve the age old issue of mod pack creation while also giving credit to the authors. This work is invaluable and has changed the modding space indefinitely for the better. 
 
-### 
+### The Authors of the Individual Resources/Videos
+
+- Since there are too many resources to individually credit everyone, I will allow the links I have provided to their works to do the individual crediting. Thank you to each and every resource author and video creator who has made a tutorial linked in this wiki. You have created a gateway for thousands of interested and prospective authors to learn about the tools Bethesda has provided and are the backbone of the community. 
