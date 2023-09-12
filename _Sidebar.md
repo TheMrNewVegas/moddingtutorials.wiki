@@ -85,19 +85,19 @@
 - [Speech Generation](https://github.com/TheMrNewVegas/moddingtutorials/wiki/69.-Speech%E2%80%90Generation)
 
 ### Skyrim Creation Kit
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
+- [The Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/70.-The%E2%80%90Basics)
+- [Weapons & Armor](https://github.com/TheMrNewVegas/moddingtutorials/wiki/71.-Weapons%E2%80%90and%E2%80%90Armor)
+- [Buidling a Dungeon](https://github.com/TheMrNewVegas/moddingtutorials/wiki/72.-Building%E2%80%90a%E2%80%90Dungeon)
+- [NPC's](https://github.com/TheMrNewVegas/moddingtutorials/wiki/73.-NPCs)
+- [Companions](https://github.com/TheMrNewVegas/moddingtutorials/wiki/74.-Companions)
+- [Navmeshing](https://github.com/TheMrNewVegas/moddingtutorials/wiki/75.-Navmesh)
+- [Spells](https://github.com/TheMrNewVegas/moddingtutorials/wiki/76.-Spells)
+- [Lighting & FX](https://github.com/TheMrNewVegas/moddingtutorials/wiki/77.-Lighting%E2%80%90and%E2%80%90FX)
+- [Scripting](https://github.com/TheMrNewVegas/moddingtutorials/wiki/78.-Scripting)
+- [Quests](https://github.com/TheMrNewVegas/moddingtutorials/wiki/79.-Quests)
+- [Landscaping](https://github.com/TheMrNewVegas/moddingtutorials/wiki/80.-Landscaping)
+- [Other Tutorials](https://github.com/TheMrNewVegas/moddingtutorials/wiki/81.-Other%E2%80%90Skyrim%E2%80%90Tuts)
+- [NIFSkope](https://github.com/TheMrNewVegas/moddingtutorials/wiki/82.-SK%E2%80%90NIFSkope)
+- [Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/83.-SK%E2%80%90Blender)
+- [3DS Max](https://github.com/TheMrNewVegas/moddingtutorials/wiki/84.-SK%E2%80%903DS%E2%80%90Max)
+- [Speech Generator](https://github.com/TheMrNewVegas/moddingtutorials/wiki/85.-Speech%E2%80%90Generator)
