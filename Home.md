@@ -2,12 +2,14 @@
 
 This wiki will serve as a repository for all information I can compile relating to the creation of mods, mod lists, mod patching, et cetera for Bethesda titles and beyond. I wanted to archive this information in a github format so that it would not be lost in the event of a discord server or other wiki was deleted by the respective author. This, of course, largely couldn't have been done without the people who have compiled these resources or made them before me.
 
+Again, this resource is not meant to be a definitive collection or a replacement for their resources, but an archive in case these resources do not exist one day. 
+
 ## Credits
 
 ### Tel Shadow & Associated Staff from the ROC Modding Discord
 
 [Discord Link](https://discord.gg/bA9eQbN7fV)
 
-- They provided the base of this list as a majority of this wiki is a copy of the discord server resources they have compiled. I please ask that if you use this resource, you join their discord and give them a proper thank you
+- They provided the base of this list as a majority of this wiki is a copy of the discord server resources they have compiled. I please ask that if you use this resource, you join their discord and give them a proper thank you. A reminder that this resource is not meant to be a definitive collection or a replacement for their resources, but an archive in case these resources do not exist one day. 
 
 ### 
