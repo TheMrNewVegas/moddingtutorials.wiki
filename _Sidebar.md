@@ -1,6 +1,7 @@
 # [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
 - [ROC Modding Discord](https://discord.gg/bA9eQbN7fV)
 - [Introduction to Creation Kit by Lively](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Making%20a%20Simple%20Patch%20With%20the%20CK.md)
+- [XEdit Lessons by Lively](https://github.com/LivelyDismay/Learn-To-Mod/wiki/xEdit-Lessons)
 
 
 # Fallout Guides
