@@ -1,5 +1,4 @@
-# [Home](https://github.com/TheMrNewVegas/TTWTrueVegas/wiki/Home)
-- [FAQ](https://www.capitalpunishmentmod.com/01Support/FAQ/FAQ/)
+# [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
 
 ## **Installation Guide**
 - [1.) **Before We Get Started**](https://www.capitalpunishmentmod.com/02InstallGuide/1-Before-We-Get-Started/)
