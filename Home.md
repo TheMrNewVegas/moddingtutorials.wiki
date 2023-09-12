@@ -12,4 +12,12 @@ Again, this resource is not meant to be a definitive collection or a replacement
 
 - They provided the base of this list as a majority of this wiki is a copy of the discord server resources they have compiled. I please ask that if you use this resource, you join their discord and give them a proper thank you. A reminder that this resource is not meant to be a definitive collection or a replacement for their resources, but an archive in case these resources do not exist one day. 
 
+### Lively
+
+[Nexus Mods Page](https://www.nexusmods.com/fallout4/users/1872172)
+
+- A few of Lively's very helpful guides have been directly linked to in our sidebar. He is a cornerstone of the modding community and I want to thank him for the work he has put towards explaining the processes of patching, modding, and more to the newer audience of interested modders!
+
+### 
+
 ### 
