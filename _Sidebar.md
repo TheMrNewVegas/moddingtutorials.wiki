@@ -3,7 +3,7 @@
 
 # Fallout Guides
 
-## **Fallout 2: Mapper**
+### **Fallout 2: Mapper**
 - [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
 - [Exit Grids](https://github.com/TheMrNewVegas/moddingtutorials/wiki/2.-FO2%E2%80%90ExitGrids)
 - [Modding on Windows 10](https://github.com/TheMrNewVegas/moddingtutorials/wiki/3.-FO2%E2%80%90W10)
