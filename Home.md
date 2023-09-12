@@ -2,7 +2,7 @@
 
 This wiki will serve as a repository for all information I can compile relating to the creation of mods, mod lists, mod patching, et cetera for Bethesda titles and beyond. I wanted to archive this information in a github format so that it would not be lost in the event of a discord server or other wiki was deleted by the respective author. This, of course, largely couldn't have been done without the people who have compiled these resources or made them before me.
 
-Again, this resource is not meant to be a definitive collection or a replacement for their resources, but an archive in case these resources do not exist one day. 
+Again, this resource is not meant to be a definitive collection or a replacement for their resources, but an archive in case these resources do not exist one day. I would also like to iterate that none of the provided guides are my own in any capacity. All credit goes to the respective authors and credit will continue to be given as more guides are added.
 
 ## Credits
 
@@ -18,6 +18,10 @@ Again, this resource is not meant to be a definitive collection or a replacement
 
 - A few of Lively's very helpful guides have been directly linked to in our sidebar. He is a cornerstone of the modding community and I want to thank him for the work he has put towards explaining the processes of patching, modding, and more to the newer audience of interested modders!
 
-### 
+### Halgari and the Wabbajack Staff Team
+
+[Website](https://www.wabbajack.org)
+
+- I have included the Wabbajack modlist compilation guide in the sidebar. Thank you to Halgari and the Wabbajack team for creating a program which can easily solve the age old issue of mod pack creation while also giving credit to the authors. This work is invaluable and has changed the modding space indefinitely for the better. 
 
 ### 
