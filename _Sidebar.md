@@ -65,3 +65,17 @@
 - [NIFSkope](https://github.com/TheMrNewVegas/moddingtutorials/wiki/55.-MW%E2%80%90NIFSkope)
 - [3DS Max](https://github.com/TheMrNewVegas/moddingtutorials/wiki/56.-MW%E2%80%903DS%E2%80%90Max)
 - [Speech Generation](https://github.com/TheMrNewVegas/moddingtutorials/wiki/57.-Speech-Generation)
+
+# Oblivion Construction Set
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
