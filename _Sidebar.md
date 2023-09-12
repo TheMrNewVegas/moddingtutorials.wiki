@@ -1,5 +1,7 @@
 # [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
 - [ROC Modding Discord](https://discord.gg/bA9eQbN7fV)
+- [Introduction to Creation Kit by Lively](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Making%20a%20Simple%20Patch%20With%20the%20CK.md)
+
 
 # Fallout Guides
 
@@ -96,6 +98,7 @@
 - [Scripting](https://github.com/TheMrNewVegas/moddingtutorials/wiki/78.-Scripting)
 - [Quests](https://github.com/TheMrNewVegas/moddingtutorials/wiki/79.-Quests)
 - [Landscaping](https://github.com/TheMrNewVegas/moddingtutorials/wiki/80.-Landscaping)
+- [Editing Grass](https://github.com/LivelyDismay/Learn-To-Mod/blob/d6463f337d70cc8953e674fccedf9104feee6325/lessons/Editing%20Grass%20in%20Skyrim.md)
 - [Other Tutorials](https://github.com/TheMrNewVegas/moddingtutorials/wiki/81.-Other%E2%80%90Skyrim%E2%80%90Tuts)
 - [NIFSkope](https://github.com/TheMrNewVegas/moddingtutorials/wiki/82.-SK%E2%80%90NIFSkope)
 - [Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/83.-SK%E2%80%90Blender)
