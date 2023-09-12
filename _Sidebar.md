@@ -67,15 +67,15 @@
 - [Speech Generation](https://github.com/TheMrNewVegas/moddingtutorials/wiki/57.-Speech-Generation)
 
 # Oblivion Construction Set
--
--
--
--
--
--
--
--
--
--
--
--
+- [The Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/58.-The%E2%80%90Basics)
+- [Landscaping & Worldscapes](https://github.com/TheMrNewVegas/moddingtutorials/wiki/59.-Landscaping%E2%80%90and%E2%80%90Worldscapes)
+- [Building a House](https://github.com/TheMrNewVegas/moddingtutorials/wiki/60.-Building%E2%80%90a%E2%80%90House)
+- [Building a Shop](https://github.com/TheMrNewVegas/moddingtutorials/wiki/61.-Building%E2%80%90a%E2%80%90Shop)
+- [NPCs](https://github.com/TheMrNewVegas/moddingtutorials/wiki/62.-NPCs)
+- [Companions](https://github.com/TheMrNewVegas/moddingtutorials/wiki/63.-Companions)
+- [AI Guide](https://github.com/TheMrNewVegas/moddingtutorials/wiki/64.-AI%E2%80%90Guide)
+- [Weapons](https://github.com/TheMrNewVegas/moddingtutorials/wiki/65.-Weapons)
+- [NIFSkope](https://github.com/TheMrNewVegas/moddingtutorials/wiki/66.-OB%E2%80%90NIFSkope)
+- [Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/67.-OB%E2%80%90Blender)
+- [3DS Max](https://github.com/TheMrNewVegas/moddingtutorials/wiki/68.-OB%E2%80%903DS%E2%80%90Max)
+- [Speech Generation](https://github.com/TheMrNewVegas/moddingtutorials/wiki/69.-Speech%E2%80%90Generation)
