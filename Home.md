@@ -5,6 +5,9 @@ This wiki will serve as a repository for all information I can compile relating 
 ## Credits
 
 ### Tel Shadow & Associated Staff from the ROC Modding Discord
+
+[Discord Link](https://discord.gg/bA9eQbN7fV)
+
 - They provided the base of this list as a majority of this wiki is a copy of the discord server resources they have compiled. I please ask that if you use this resource, you join their discord and give them a proper thank you
 
 ### 
