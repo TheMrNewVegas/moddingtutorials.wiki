@@ -1,6 +1,7 @@
 # [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
+- [ROC Modding Discord](https://discord.gg/bA9eQbN7fV)
 
-## **Fallout 2: Mapper**
+# **Fallout 2: Mapper**
 - [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
 - [Exit Grids](https://github.com/TheMrNewVegas/moddingtutorials/wiki/2.-FO2%E2%80%90ExitGrids)
 - [Modding on Windows 10](https://github.com/TheMrNewVegas/moddingtutorials/wiki/3.-FO2%E2%80%90W10)
@@ -9,7 +10,7 @@
 - [SFX](https://github.com/TheMrNewVegas/moddingtutorials/wiki/6.-FO2%E2%80%90SFX)
 - [Critter & Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/7.-FO2%E2%80%90Blender)
 
-## **Fallout 3/NV G.E.C.K**
+# **Fallout 3/NV G.E.C.K**
 - [Getting Started](https://github.com/TheMrNewVegas/moddingtutorials/wiki/8.-Getting%E2%80%90Started)
 - [GECK Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/9.-Geck%E2%80%90Basics)
 - [Geck Game Settings](https://github.com/TheMrNewVegas/moddingtutorials/wiki/10.-Geck%E2%80%90Game%E2%80%90Settings)
