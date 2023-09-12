@@ -1,13 +1,13 @@
 # [Home](https://github.com/TheMrNewVegas/moddingtutorials/wiki)
 
 ## **Fallout 2 Guides**
-### - [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
-### - [Exit Grids](https://github.com/TheMrNewVegas/moddingtutorials/wiki/2.-FO2%E2%80%90ExitGrids)
-### - [Modding on Windows 10](https://github.com/TheMrNewVegas/moddingtutorials/wiki/3.-FO2%E2%80%90W10)
-### - [FO2 Script Extender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/4.-FO2%E2%80%90Sfall%E2%80%90Intro)
-### - [Basic Dialogue](https://github.com/TheMrNewVegas/moddingtutorials/wiki/5.-FO2%E2%80%90Dialogue)
-### - [SFX](https://github.com/TheMrNewVegas/moddingtutorials/wiki/6.-FO2%E2%80%90SFX)
-### - [Critter & Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/7.-FO2%E2%80%90Blender)
+#### - [Modding Basics](https://github.com/TheMrNewVegas/moddingtutorials/wiki/1.-FO2%E2%80%90Basics)
+#### - [Exit Grids](https://github.com/TheMrNewVegas/moddingtutorials/wiki/2.-FO2%E2%80%90ExitGrids)
+#### - [Modding on Windows 10](https://github.com/TheMrNewVegas/moddingtutorials/wiki/3.-FO2%E2%80%90W10)
+#### - [FO2 Script Extender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/4.-FO2%E2%80%90Sfall%E2%80%90Intro)
+#### - [Basic Dialogue](https://github.com/TheMrNewVegas/moddingtutorials/wiki/5.-FO2%E2%80%90Dialogue)
+#### - [SFX](https://github.com/TheMrNewVegas/moddingtutorials/wiki/6.-FO2%E2%80%90SFX)
+#### - [Critter & Blender](https://github.com/TheMrNewVegas/moddingtutorials/wiki/7.-FO2%E2%80%90Blender)
 
 ## **Manual Installation Steps**
 - [**Manual DXVK Uninstall**](https://www.capitalpunishmentmod.com/01Support/DXVK-Uninstall/)
